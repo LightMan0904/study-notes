@@ -11,7 +11,7 @@
 |---|---|---|
 | [bus-protocols](bus-protocols/) | 总线与协议 | 已整理（CAN/CAN FD、LIN、车载以太网、DoIP、SOME/IP） |
 | [linux](linux/) | Linux 使用与排错 | 已整理（命令与排错） |
-| [adb](adb/) | ADB 与 Android 调试 | 待补充 |
+| [adb](adb/) | ADB 调试与自动化 | 已整理（TBOX/车机） |
 | [tools](tools/) | 常用工具与效率方法 | 待补充 |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
@@ -32,3 +32,4 @@
 - 2026-12-08：新增 linux/ 嵌入式 Linux 使用与排错资料（目录结构、常用命令、网络/存储/权限、排障流程）
 - 2026-12-08：新增 programming-languages/ Python 与 CAPL 笔记（AI 协作与代码审查向）
 - 2026-12-08：新增 bus-protocols/ 车载总线协议资料（CAN/CAN FD、LIN、车载以太网、DoIP、SOME/IP）
+- 2026-12-08：新增 adb/ ADB 调试与自动化资料（架构、命令、日志、forward、排障、脚本化）
