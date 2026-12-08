@@ -13,6 +13,8 @@
 | [linux](linux/) | Linux 使用与排错 | 已整理（命令与排错） |
 | [adb](adb/) | ADB 调试与自动化 | 已整理（TBOX/车机） |
 | [tools](tools/) | 常用工具与效率方法 | 待补充 |
+| [bluetooth](bluetooth/) | 蓝牙 | 待补充 |
+| [power-management](power-management/) | 电源管理 | 待补充 |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准索引与学习摘要 | 已建索引 |
