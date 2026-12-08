@@ -13,7 +13,7 @@
 | [linux](linux/) | Linux 使用与排错 | 待补充 |
 | [adb](adb/) | ADB 与 Android 调试 | 待补充 |
 | [tools](tools/) | 常用工具与效率方法 | 待补充 |
-| [robot-testing](robot-testing/) | 机器人测试 | 待补充 |
+| [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准索引与学习摘要 | 已建索引 |
 
 ## 写作约定
@@ -27,3 +27,4 @@
 ## 更新记录
 
 - 2026-12-08：初始化目录结构
+- 2026-12-08：新增 robot-testing/ROS2 入门篇学习笔记（鱼香ROS《动手学ROS2》第 1–5 章）
