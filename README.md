@@ -10,6 +10,7 @@
 | Directory | 主题 | 状态 |
 |---|---|---|
 | [bus-protocols](bus-protocols/) | 总线与协议 | 已整理（CAN/CAN FD、LIN、车载以太网、DoIP、SOME/IP） |
+| [bluetooth](bluetooth/) | 蓝牙与车载音频 | 已整理（配对/回连、HFP/PBAP、A2DP/AVRCP、音频焦点、测试排障） |
 | [linux](linux/) | Linux 使用与排错 | 已整理（命令与排错） |
 | [adb](adb/) | ADB 调试与自动化 | 已整理（TBOX/车机） |
 | [tools](tools/) | 常用工具与效率方法 | 待补充 |
@@ -35,3 +36,4 @@
 - 2026-12-08：新增 programming-languages/ Python 与 CAPL 笔记（AI 协作与代码审查向）
 - 2026-12-08：新增 bus-protocols/ 车载总线协议资料（CAN/CAN FD、LIN、车载以太网、DoIP、SOME/IP）
 - 2026-12-08：新增 adb/ ADB 调试与自动化资料（架构、命令、日志、forward、排障、脚本化）
+- 2026-12-08：新增 bluetooth/ 蓝牙与车载音频资料（配对/回连、HFP/PBAP、A2DP/AVRCP、音频焦点、测试排障）
