@@ -10,7 +10,7 @@
 | Directory | 主题 | 状态 |
 |---|---|---|
 | [bus-protocols](bus-protocols/) | 总线与协议 | 待补充 |
-| [linux](linux/) | Linux 使用与排错 | 待补充 |
+| [linux](linux/) | Linux 使用与排错 | 已整理（命令与排错） |
 | [adb](adb/) | ADB 与 Android 调试 | 待补充 |
 | [tools](tools/) | 常用工具与效率方法 | 待补充 |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
@@ -29,3 +29,4 @@
 
 - 2026-12-08：初始化目录结构
 - 2026-12-08：新增 robot-testing/ROS2 入门篇学习笔记（鱼香ROS《动手学ROS2》第 1–5 章）
+- 2026-12-08：新增 linux/ 嵌入式 Linux 使用与排错资料（目录结构、常用命令、网络/存储/权限、排障流程）
