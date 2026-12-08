@@ -14,6 +14,7 @@
 | [adb](adb/) | ADB 与 Android 调试 | 待补充 |
 | [tools](tools/) | 常用工具与效率方法 | 待补充 |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
+| [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | 目录已建 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准索引与学习摘要 | 已建索引 |
 
 ## 写作约定
