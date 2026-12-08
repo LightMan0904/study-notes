@@ -6,7 +6,7 @@
 
 - 读者背景：在 TBOX、记录仪、屏类产品这类嵌入式 Linux 设备上简单使用 ADB，PC 端是 Windows，工具是官方 platform-tools。
 - 目标：说清 adb 的三段结构；读懂 `adb devices -l` 的每一列；遇到连不上能按固定顺序排查；会做授权、多设备选择和网络调试；把一次成功的连接固化成台架基线。
-- 配套：[02-commands-and-shell.md](02-commands-and-shell.md) 讲命令与 shell；03 讲文件、日志与证据；04 讲端口转发与自动化；05 讲排障专题；06 讲脚本封装。
+- 配套：[02-命令与Shell(commands-and-shell).md](<02-命令与Shell(commands-and-shell).md>) 讲命令与 shell；03 讲文件、日志与证据；04 讲端口转发与自动化；05 讲排障专题；06 讲脚本封装。
 - 约定：`<serial>` 是设备序列号占位符（网络 ADB 时是 `IP:端口`），`192.0.2.10` 是文档保留地址；命令统一写 `adb -s <serial> ...`，方便直接复用到多设备台架。
 
 ## 2. 核心内容

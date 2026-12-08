@@ -17,11 +17,11 @@
 
 | 阶段 | 内容 | 对应笔记 |
 |---|---|---|
-| 1. 读懂基础 | 类型/可变性、list/dict、控制流、函数、推导式 | [01-basics-and-data-structures.md](01-basics-and-data-structures.md) |
-| 2. 处理文本 | strip/split/join、正则、datetime、日志解析 | [02-strings-logs-and-regex.md](02-strings-logs-and-regex.md) |
-| 3. 读写数据 | 文件编码、JSON/CSV/Excel、异常、二进制/hex | [03-files-json-csv-excel.md](03-files-json-csv-excel.md) |
-| 4. 调试与验证 | traceback、logging、assert/pdb、pytest 入门、venv | [04-errors-debugging-and-pytest.md](04-errors-debugging-and-pytest.md) |
-| 5. AI 协作 | 提示词、分步生成、代码审查、脏数据验证 | [05-ai-assisted-python.md](05-ai-assisted-python.md) |
+| 1. 读懂基础 | 类型/可变性、list/dict、控制流、函数、推导式 | [01-基础与数据结构(basics-and-data-structures).md](<01-基础与数据结构(basics-and-data-structures).md>) |
+| 2. 处理文本 | strip/split/join、正则、datetime、日志解析 | [02-字符串日志与正则(strings-logs-and-regex).md](<02-字符串日志与正则(strings-logs-and-regex).md>) |
+| 3. 读写数据 | 文件编码、JSON/CSV/Excel、异常、二进制/hex | [03-文件与JSON-CSV-Excel(files-json-csv-excel).md](<03-文件与JSON-CSV-Excel(files-json-csv-excel).md>) |
+| 4. 调试与验证 | traceback、logging、assert/pdb、pytest 入门、venv | [04-错误调试与pytest(errors-debugging-and-pytest).md](<04-错误调试与pytest(errors-debugging-and-pytest).md>) |
+| 5. AI 协作 | 提示词、分步生成、代码审查、脏数据验证 | [05-AI辅助Python(ai-assisted-python).md](<05-AI辅助Python(ai-assisted-python).md>) |
 
 如果只做一件事：先把 `01` 的 list/dict 和 `02` 的字符串/正则练熟，这两块覆盖大多数日志和报文处理。
 
@@ -49,11 +49,11 @@ pip install -r requirements.txt
 
 | 文件 | 内容 |
 |---|---|
-| [01-basics-and-data-structures.md](01-basics-and-data-structures.md) | 变量/类型、list/dict/tuple/set、控制流、函数、推导式、常见坑 |
-| [02-strings-logs-and-regex.md](02-strings-logs-and-regex.md) | 字符串、日志行解析、正则、时间处理、脏数据 |
-| [03-files-json-csv-excel.md](03-files-json-csv-excel.md) | `with open`、编码、JSON/CSV/Excel、二进制/hex、异常 |
-| [04-errors-debugging-and-pytest.md](04-errors-debugging-and-pytest.md) | traceback、logging、pdb、pytest 入门、venv、argparse |
-| [05-ai-assisted-python.md](05-ai-assisted-python.md) | AI 协作流程、提示词模板、审查清单、看不懂的语法 |
+| [01-基础与数据结构(basics-and-data-structures).md](<01-基础与数据结构(basics-and-data-structures).md>) | 变量/类型、list/dict/tuple/set、控制流、函数、推导式、常见坑 |
+| [02-字符串日志与正则(strings-logs-and-regex).md](<02-字符串日志与正则(strings-logs-and-regex).md>) | 字符串、日志行解析、正则、时间处理、脏数据 |
+| [03-文件与JSON-CSV-Excel(files-json-csv-excel).md](<03-文件与JSON-CSV-Excel(files-json-csv-excel).md>) | `with open`、编码、JSON/CSV/Excel、二进制/hex、异常 |
+| [04-错误调试与pytest(errors-debugging-and-pytest).md](<04-错误调试与pytest(errors-debugging-and-pytest).md>) | traceback、logging、pdb、pytest 入门、venv、argparse |
+| [05-AI辅助Python(ai-assisted-python).md](<05-AI辅助Python(ai-assisted-python).md>) | AI 协作流程、提示词模板、审查清单、看不懂的语法 |
 
 ## 5. 能力边界
 

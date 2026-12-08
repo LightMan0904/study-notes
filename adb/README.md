@@ -49,12 +49,12 @@ PC GUI ──adb push──► 设备 /data/local/tmp/helper
 
 | 文件 | 内容 |
 |---|---|
-| [01-adb-architecture-and-setup.md](01-adb-architecture-and-setup.md) | client/server/adbd、5037、USB/TCP、安装、版本、设备状态、授权、驱动 |
-| [02-commands-and-shell.md](02-commands-and-shell.md) | devices/shell/exec-out、root/remount/reboot、Android vs Linux 命令、TBOX 场景 |
-| [03-files-logs-and-evidence.md](03-files-logs-and-evidence.md) | push/pull、logcat/dmesg/系统日志、截图、证据包、校验 |
-| [04-forward-reverse-and-automation.md](04-forward-reverse-and-automation.md) | forward/reverse、网络 ADB、平台链路、5037 shell v2、失败模式 |
-| [05-troubleshooting.md](05-troubleshooting.md) | 设备不在/unauthorized/offline/5037/版本/权限/端口/Windows |
-| [06-adb-scripting-and-ai.md](06-adb-scripting-and-ai.md) | Python 封装、超时/清理、AI 生成 ADB 脚本审查 |
+| [01-ADB架构与配置(adb-architecture-and-setup).md](<01-ADB架构与配置(adb-architecture-and-setup).md>) | client/server/adbd、5037、USB/TCP、安装、版本、设备状态、授权、驱动 |
+| [02-命令与Shell(commands-and-shell).md](<02-命令与Shell(commands-and-shell).md>) | devices/shell/exec-out、root/remount/reboot、Android vs Linux 命令、TBOX 场景 |
+| [03-文件日志与证据(files-logs-and-evidence).md](<03-文件日志与证据(files-logs-and-evidence).md>) | push/pull、logcat/dmesg/系统日志、截图、证据包、校验 |
+| [04-Forward与Reverse自动化(forward-reverse-and-automation).md](<04-Forward与Reverse自动化(forward-reverse-and-automation).md>) | forward/reverse、网络 ADB、平台链路、5037 shell v2、失败模式 |
+| [05-ADB排障(troubleshooting).md](<05-ADB排障(troubleshooting).md>) | 设备不在/unauthorized/offline/5037/版本/权限/端口/Windows |
+| [06-ADB脚本与AI(adb-scripting-and-ai).md](<06-ADB脚本与AI(adb-scripting-and-ai).md>) | Python 封装、超时/清理、AI 生成 ADB 脚本审查 |
 
 ## 5. 常用命令速查
 

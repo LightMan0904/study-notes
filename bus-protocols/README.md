@@ -33,18 +33,18 @@
 
 | 文件 | 内容 | 测试相关度 |
 |---|---|---|
-| [01-can-basics.md](01-can-basics.md) | CAN 物理层、位时序、帧结构、仲裁 | 高 |
-| [02-can-error-handling.md](02-can-error-handling.md) | 五类错误、TEC/REC、Error Passive、Bus-Off、恢复 | 高 |
-| [03-can-fd.md](03-can-fd.md) | CAN FD 帧、BRS/ESI、DLC、CRC、ISO/non-ISO | 高 |
-| [04-can-tp-and-uds.md](04-can-tp-and-uds.md) | ISO-TP、UDS 服务/NRC、会话/安全访问、刷写、DoCAN | 高 |
-| [05-can-testing.md](05-can-testing.md) | CANoe/DBC/CAPL、采样点、总线负载、字节序、NM 概述 | 高 |
-| [06-lin.md](06-lin.md) | LIN 物理层、帧、调度表、睡眠/唤醒、诊断与测试 | 中 |
-| [07-automotive-ethernet.md](07-automotive-ethernet.md) | 100BASE-T1/1000BASE-T1、拓扑、VLAN、TSN、协议栈 | 高 |
-| [08-doip.md](08-doip.md) | DoIP 发现、路由激活、诊断报文、与 DoCAN 对比 | 高 |
-| [09-someip.md](09-someip.md) | SOME/IP 消息头、Method/Event/Field、SD、与 DoIP 区别 | 中高 |
-| [10-ethernet-testing.md](10-ethernet-testing.md) | 以太网分层测试、抓包、性能、故障注入 | 高 |
-| [11-bus-comparison.md](11-bus-comparison.md) | CAN/CAN FD/LIN/以太网对比、选型、迁移 | 中 |
-| [glossary.md](glossary.md) | 术语速查 | 工具 |
+| [01-CAN基础(can-basics).md](<01-CAN基础(can-basics).md>) | CAN 物理层、位时序、帧结构、仲裁 | 高 |
+| [02-CAN错误处理(can-error-handling).md](<02-CAN错误处理(can-error-handling).md>) | 五类错误、TEC/REC、Error Passive、Bus-Off、恢复 | 高 |
+| [03-CAN-FD(can-fd).md](<03-CAN-FD(can-fd).md>) | CAN FD 帧、BRS/ESI、DLC、CRC、ISO/non-ISO | 高 |
+| [04-CAN传输层与UDS(can-tp-and-uds).md](<04-CAN传输层与UDS(can-tp-and-uds).md>) | ISO-TP、UDS 服务/NRC、会话/安全访问、刷写、DoCAN | 高 |
+| [05-CAN测试(can-testing).md](<05-CAN测试(can-testing).md>) | CANoe/DBC/CAPL、采样点、总线负载、字节序、NM 概述 | 高 |
+| [06-LIN总线(lin).md](<06-LIN总线(lin).md>) | LIN 物理层、帧、调度表、睡眠/唤醒、诊断与测试 | 中 |
+| [07-车载以太网(automotive-ethernet).md](<07-车载以太网(automotive-ethernet).md>) | 100BASE-T1/1000BASE-T1、拓扑、VLAN、TSN、协议栈 | 高 |
+| [08-DoIP诊断(doip).md](<08-DoIP诊断(doip).md>) | DoIP 发现、路由激活、诊断报文、与 DoCAN 对比 | 高 |
+| [09-SOMEIP(someip).md](<09-SOMEIP(someip).md>) | SOME/IP 消息头、Method/Event/Field、SD、与 DoIP 区别 | 中高 |
+| [10-以太网测试(ethernet-testing).md](<10-以太网测试(ethernet-testing).md>) | 以太网分层测试、抓包、性能、故障注入 | 高 |
+| [11-总线对比(bus-comparison).md](<11-总线对比(bus-comparison).md>) | CAN/CAN FD/LIN/以太网对比、选型、迁移 | 中 |
+| [99-术语表(glossary).md](<99-术语表(glossary).md>) | 术语速查 | 工具 |
 
 ## 3. 总线速查
 

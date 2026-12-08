@@ -127,7 +127,7 @@
 ## 6. 参考
 
 - [ISO 11898-1:2024: CAN data link layer](https://www.iso.org/standard/86384.html)
-- [ISO 11898-2:2024: High-speed physical medium attachment (PMA) sublayer](https://www.iso.org/standard/85120.html)
+- [ISO 11898-2:2026: High-speed physical medium attachment (PMA) sublayer](https://www.iso.org/standard/90697.html)
 - [ISO 17987-1:2025: LIN general information](https://www.iso.org/standard/85125.html)
 - [IEEE 802.3bw: 100BASE-T1](https://standards.ieee.org/ieee/802.3bw/6034/)
 - [IEEE 802.3bp: 1000BASE-T1](https://standards.ieee.org/ieee/802.3bp/6033/)

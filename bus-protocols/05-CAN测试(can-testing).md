@@ -8,7 +8,7 @@
 - 目标一：给出一张可执行的测试矩阵，每行都有方法、判据和证据，而不是「测一下通信正常」。
 - 目标二：把 DBC 的字节序、因子偏移讲到不会看错，这是信号类问题最高频的误判来源。
 - 目标三：给出常见故障的排查顺序，先做什么、后做什么，避免一上来就怀疑 ECU 软件。
-- 边界：不涉及具体车型与项目；诊断服务见 [04 篇](04-can-tp-and-uds.md)，CAPL 语法见 [../programming-languages/capl](../programming-languages/capl)。
+- 边界：不涉及具体车型与项目；诊断服务见 [04 篇](<04-CAN传输层与UDS(can-tp-and-uds).md>)，CAPL 语法见 [../programming-languages/capl](../programming-languages/capl)。
 - 前置：CAN 帧格式、仲裁、错误帧的基本概念，见本目录前几篇。
 
 ## 2. 核心内容

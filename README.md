@@ -14,15 +14,14 @@
 | [linux](linux/) | Linux 使用与排错 | 已整理（命令与排错） |
 | [adb](adb/) | ADB 调试与自动化 | 已整理（TBOX/车机） |
 | [tools](tools/) | 常用工具与效率方法 | 待补充 |
-| [bluetooth](bluetooth/) | 蓝牙 | 待补充 |
-| [power-management](power-management/) | 电源管理 | 待补充 |
+| [power-management](power-management/) | 电源管理 | 已整理（架构/信号、状态机、休眠唤醒、MCU 时序、电压、功耗、测试） |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准索引与学习摘要 | 已建索引 |
 
 ## 写作约定
 
-- 一篇笔记一个 Markdown 文件，文件名使用英文小写加连字符，例如 `can-bus-basics.md`
+- 一篇笔记一个 Markdown 文件，文件名使用 `x-中文(英文).md`，例如 `01-CAN基础(can-basics).md`；目录 `README.md` 保留为入口。
 - 笔记开头写标题、日期和标签
 - 图片放在 `assets/<topic>/` 下，引用时使用相对路径
 - 引用文章或书籍时写自己的总结，不整段复制受版权保护的内容
@@ -37,3 +36,5 @@
 - 2026-12-08：新增 bus-protocols/ 车载总线协议资料（CAN/CAN FD、LIN、车载以太网、DoIP、SOME/IP）
 - 2026-12-08：新增 adb/ ADB 调试与自动化资料（架构、命令、日志、forward、排障、脚本化）
 - 2026-12-08：新增 bluetooth/ 蓝牙与车载音频资料（配对/回连、HFP/PBAP、A2DP/AVRCP、音频焦点、测试排障）
+- 2026-12-08：新增 power-management/ 电源管理资料（架构/信号、状态机、休眠唤醒、MCU 时序、电压、功耗、上下电数据、测试）
+- 2026-12-08：笔记文件统一改为 `x-中文(英文).md` 命名（目录 README 保留）

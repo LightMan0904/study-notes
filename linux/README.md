@@ -21,14 +21,14 @@
 
 | 需求 | 主要文件 | 说明 |
 |---|---|---|
-| Linux 目录结构 | [01-filesystem-structure.md](01-filesystem-structure.md) | FHS、嵌入式扩展目录、只读根、路径 |
-| `vi` | [04-vi.md](04-vi.md) | 模式、编辑、搜索替换、保存退出、恢复 |
-| `tail`、`grep` | [03-text-and-logs.md](03-text-and-logs.md) | 日志查看、过滤、上下文、统计 |
-| `tar` | [02-file-and-archive.md](02-file-and-archive.md) | 打包/解包、压缩、校验、权限 |
-| `ps`、`top`、`kill` | [05-process-and-system.md](05-process-and-system.md) | 进程查看、资源占用、信号、服务 |
-| `ping`、`scp`、`sz`、`rz` | [07-network-and-transfer.md](07-network-and-transfer.md) | 网络连通、远程拷贝、ZMODEM 传输 |
-| `mount`、`df` | [06-storage-and-mount.md](06-storage-and-mount.md) | 挂载、磁盘/inode、只读根、U 盘/SD |
-| `chmod` | [08-permissions-and-users.md](08-permissions-and-users.md) | 权限、属主、umask、用户组 |
+| Linux 目录结构 | [01-文件系统结构(filesystem-structure).md](<01-文件系统结构(filesystem-structure).md>) | FHS、嵌入式扩展目录、只读根、路径 |
+| `vi` | [04-vi编辑器(vi).md](<04-vi编辑器(vi).md>) | 模式、编辑、搜索替换、保存退出、恢复 |
+| `tail`、`grep` | [03-文本与日志(text-and-logs).md](<03-文本与日志(text-and-logs).md>) | 日志查看、过滤、上下文、统计 |
+| `tar` | [02-文件与归档(file-and-archive).md](<02-文件与归档(file-and-archive).md>) | 打包/解包、压缩、校验、权限 |
+| `ps`、`top`、`kill` | [05-进程与系统(process-and-system).md](<05-进程与系统(process-and-system).md>) | 进程查看、资源占用、信号、服务 |
+| `ping`、`scp`、`sz`、`rz` | [07-网络与传输(network-and-transfer).md](<07-网络与传输(network-and-transfer).md>) | 网络连通、远程拷贝、ZMODEM 传输 |
+| `mount`、`df` | [06-存储与挂载(storage-and-mount).md](<06-存储与挂载(storage-and-mount).md>) | 挂载、磁盘/inode、只读根、U 盘/SD |
+| `chmod` | [08-权限与用户(permissions-and-users).md](<08-权限与用户(permissions-and-users).md>) | 权限、属主、umask、用户组 |
 
 补充内容：文件查找与打包（02）、文本与日志（03）、进程与系统（05）、存储（06）、网络（07）、权限（08）、内核/启动/设备（09）、Shell 与现场排障（10）。
 
@@ -106,16 +106,16 @@
 
 | 文件 | 内容 |
 |---|---|
-| [01-filesystem-structure.md](01-filesystem-structure.md) | 目录结构、挂载点、路径、文件类型 |
-| [02-file-and-archive.md](02-file-and-archive.md) | 文件操作、find、tar、校验、磁盘占用 |
-| [03-text-and-logs.md](03-text-and-logs.md) | 查看/过滤/统计日志、sed/awk、journalctl |
-| [04-vi.md](04-vi.md) | vi/vim 编辑、搜索替换、保存退出、恢复 |
-| [05-process-and-system.md](05-process-and-system.md) | ps/top/kill、服务、内存、/proc |
-| [06-storage-and-mount.md](06-storage-and-mount.md) | df/du/mount/umount、fstab、只读根、U 盘/SD |
-| [07-network-and-transfer.md](07-network-and-transfer.md) | ping/ip/ss/ssh/scp/sz/rz、抓包 |
-| [08-permissions-and-users.md](08-permissions-and-users.md) | chmod/chown/umask、用户组、特殊位 |
-| [09-kernel-boot-and-devices.md](09-kernel-boot-and-devices.md) | uname/dmesg/模块/启动/时间/AArch64 |
-| [10-shell-and-troubleshooting.md](10-shell-and-troubleshooting.md) | 管道重定向、脚本、现场定界与证据采集 |
+| [01-文件系统结构(filesystem-structure).md](<01-文件系统结构(filesystem-structure).md>) | 目录结构、挂载点、路径、文件类型 |
+| [02-文件与归档(file-and-archive).md](<02-文件与归档(file-and-archive).md>) | 文件操作、find、tar、校验、磁盘占用 |
+| [03-文本与日志(text-and-logs).md](<03-文本与日志(text-and-logs).md>) | 查看/过滤/统计日志、sed/awk、journalctl |
+| [04-vi编辑器(vi).md](<04-vi编辑器(vi).md>) | vi/vim 编辑、搜索替换、保存退出、恢复 |
+| [05-进程与系统(process-and-system).md](<05-进程与系统(process-and-system).md>) | ps/top/kill、服务、内存、/proc |
+| [06-存储与挂载(storage-and-mount).md](<06-存储与挂载(storage-and-mount).md>) | df/du/mount/umount、fstab、只读根、U 盘/SD |
+| [07-网络与传输(network-and-transfer).md](<07-网络与传输(network-and-transfer).md>) | ping/ip/ss/ssh/scp/sz/rz、抓包 |
+| [08-权限与用户(permissions-and-users).md](<08-权限与用户(permissions-and-users).md>) | chmod/chown/umask、用户组、特殊位 |
+| [09-内核启动与设备(kernel-boot-and-devices).md](<09-内核启动与设备(kernel-boot-and-devices).md>) | uname/dmesg/模块/启动/时间/AArch64 |
+| [10-Shell与排错(shell-and-troubleshooting).md](<10-Shell与排错(shell-and-troubleshooting).md>) | 管道重定向、脚本、现场定界与证据采集 |
 
 ## 8. 更新记录
 

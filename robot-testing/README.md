@@ -24,12 +24,12 @@
 
 | 阶段 | 学什么 | 验收（能独立做到） | 对应笔记 |
 |---|---|---|---|
-| 0. 环境（0.5 天） | Ubuntu 22.04 + ROS2 Humble | `ros2 run demo_nodes_cpp talker` 与 `ros2 run demo_nodes_py listener` 能互通 | [第 1 章](ros2-basics/01-ros2-intro-and-install.md) |
-| 1. 概念（2 天） | 节点、工作空间、功能包、colcon | 自建一个包，编译并启动自己的节点 | [第 2 章](ros2-basics/02-node-and-build.md) |
-| 2. 通信（3 天） | 话题、服务、接口、QoS | 能 `topic echo/pub`、`service call`、看得懂 `rqt_graph` | [第 3 章](ros2-basics/03-topic-and-service.md) |
-| 3. 配置与控制（2 天） | 参数、Action、生命周期 | 能改参数、发 goal 看 feedback、取消任务 | [第 4 章](ros2-basics/04-param-and-action.md) |
-| 4. 工具与复现（3 天） | launch、RViz、RQT、rosbag、Gazebo | launch 一键起系统；录包后能离线回放定位 | [第 5 章](ros2-basics/05-tools.md) |
-| 5. 测试方法（1 天） | 分层定界、验证矩阵、排障流程 | 拿到一个“收不到数据”的问题，能按流程定位到层 | [测试手册](test-playbook.md) |
+| 0. 环境（0.5 天） | Ubuntu 22.04 + ROS2 Humble | `ros2 run demo_nodes_cpp talker` 与 `ros2 run demo_nodes_py listener` 能互通 | [第 1 章](<ros2-basics/01-ROS2介绍与安装(ros2-intro-and-install).md>) |
+| 1. 概念（2 天） | 节点、工作空间、功能包、colcon | 自建一个包，编译并启动自己的节点 | [第 2 章](<ros2-basics/02-节点与构建(node-and-build).md>) |
+| 2. 通信（3 天） | 话题、服务、接口、QoS | 能 `topic echo/pub`、`service call`、看得懂 `rqt_graph` | [第 3 章](<ros2-basics/03-话题与服务(topic-and-service).md>) |
+| 3. 配置与控制（2 天） | 参数、Action、生命周期 | 能改参数、发 goal 看 feedback、取消任务 | [第 4 章](<ros2-basics/04-参数与动作(param-and-action).md>) |
+| 4. 工具与复现（3 天） | launch、RViz、RQT、rosbag、Gazebo | launch 一键起系统；录包后能离线回放定位 | [第 5 章](<ros2-basics/05-常用工具(tools).md>) |
+| 5. 测试方法（1 天） | 分层定界、验证矩阵、排障流程 | 拿到一个“收不到数据”的问题，能按流程定位到层 | [测试手册](<10-测试手册(test-playbook).md>) |
 
 学习时每个概念都问三句：**怎么启动？怎么观测？怎么造故障？** 答不出来就说明还没学会。
 
@@ -41,8 +41,8 @@
 |---|---|---|
 | [ros2-basics/](ros2-basics/) | 鱼香ROS《动手学ROS2》入门篇（第 1–5 章）整理 | 已整理 |
 | [ros2-basics/README.md](ros2-basics/README.md) | 课程地图、62 个可见小节覆盖表、原文缺口 | 已整理 |
-| [ros2-basics/glossary.md](ros2-basics/glossary.md) | 术语速查（中英对照 + 命令 + 测试关注点） | 已整理 |
-| [test-playbook.md](test-playbook.md) | 机器人测试的分层定界、验证矩阵、录包规范 | 已整理 |
+| [ros2-basics/99-术语表(glossary).md](<ros2-basics/99-术语表(glossary).md>) | 术语速查（中英对照 + 命令 + 测试关注点） | 已整理 |
+| [10-测试手册(test-playbook).md](<10-测试手册(test-playbook).md>) | 机器人测试的分层定界、验证矩阵、录包规范 | 已整理 |
 
 ## 4. 车载测试 ↔ 机器人测试对照
 
@@ -59,7 +59,7 @@
 
 ## 5. 写作与引用约定
 
-- 一篇笔记一个 Markdown 文件，文件名英文小写加连字符。
+- 一篇笔记一个 Markdown 文件，文件名使用 `x-中文(英文).md`，例如 `01-ROS2介绍与安装(ros2-intro-and-install).md`。
 - 开头写标题、更新日期、标签和来源；引用原文只做**自己的总结**，不整段复制、不转贴原文图片。
 - 不写公司名、客户名、项目名、内部型号、真实日志、内网地址、个人信息。
 - 命令以 ROS2 **Humble** 为准；原文截图若来自 Foxy，以 `ros2 <cmd> -h` 的实际输出为准。

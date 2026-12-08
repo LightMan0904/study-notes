@@ -8,13 +8,13 @@
 
 | 章 | 主题 | 笔记 | 可见小节 | 测试岗重点 | 建议学时 |
 |---|---|---|---|---|---|
-| 1 | ROS2 介绍、架构、安装、Linux 基础 | [01-ros2-intro-and-install.md](01-ros2-intro-and-install.md) | 12 | 五层架构、DDS、环境自检 | 0.5–1 天 |
-| 2 | 节点、工作空间、功能包、colcon、多机 | [02-node-and-build.md](02-node-and-build.md) | 16 | 包 / 节点起不来、域 ID 隔离 | 2 天 |
-| 3 | 话题、服务、接口、QoS、DDS | [03-topic-and-service.md](03-topic-and-service.md) | 16 | 收发是否通、频率 / 类型 / QoS | 3 天 |
-| 4 | 参数、Action、生命周期 | [04-param-and-action.md](04-param-and-action.md) | 11 | 配置是否生效、长任务反馈 / 取消 | 2 天 |
-| 5 | launch、CLI、RViz、RQT、rosbag、Gazebo | [05-tools.md](05-tools.md) | 7 | 环境复现、录包回放、仿真差异 | 3 天 |
+| 1 | ROS2 介绍、架构、安装、Linux 基础 | [01-ROS2介绍与安装(ros2-intro-and-install).md](<01-ROS2介绍与安装(ros2-intro-and-install).md>) | 12 | 五层架构、DDS、环境自检 | 0.5–1 天 |
+| 2 | 节点、工作空间、功能包、colcon、多机 | [02-节点与构建(node-and-build).md](<02-节点与构建(node-and-build).md>) | 16 | 包 / 节点起不来、域 ID 隔离 | 2 天 |
+| 3 | 话题、服务、接口、QoS、DDS | [03-话题与服务(topic-and-service).md](<03-话题与服务(topic-and-service).md>) | 16 | 收发是否通、频率 / 类型 / QoS | 3 天 |
+| 4 | 参数、Action、生命周期 | [04-参数与动作(param-and-action).md](<04-参数与动作(param-and-action).md>) | 11 | 配置是否生效、长任务反馈 / 取消 | 2 天 |
+| 5 | launch、CLI、RViz、RQT、rosbag、Gazebo | [05-常用工具(tools).md](<05-常用工具(tools).md>) | 7 | 环境复现、录包回放、仿真差异 | 3 天 |
 
-合计 **62 个可见小节**。术语查 [glossary.md](glossary.md)；跨章测试方法查 [../test-playbook.md](../test-playbook.md)。
+合计 **62 个可见小节**。术语查 [99-术语表(glossary).md](<99-术语表(glossary).md>)；跨章测试方法查 [../10-测试手册(test-playbook).md](<../10-测试手册(test-playbook).md>)。
 
 ## 2. 覆盖表（原文小节 → 状态）
 
@@ -99,7 +99,7 @@
 2. 每章先读“核心概念”，再把“关键命令”在终端敲一遍；
 3. 读“测试视角”时，把每条都当成一个测试点：能不能观测？怎么造故障？证据怎么留？
 4. 自测题答不出来，回到原文对应小节补；
-5. 五章过完后，用 [../test-playbook.md](../test-playbook.md) 做一次串讲。
+5. 五章过完后，用 [../10-测试手册(test-playbook).md](<../10-测试手册(test-playbook).md>) 做一次串讲。
 
 ## 5. 版本说明
 

@@ -14,11 +14,11 @@
 
 | 阶段 | 内容 | 对应笔记 |
 |---|---|---|
-| 1. 事件模型 | 无 main、事件块、variables、控制流、函数 | [01-event-model-and-syntax.md](01-event-model-and-syntax.md) |
-| 2. 报文/信号/定时器 | `message`、`output`、`$Signal`、Factor/Offset、`msTimer` | [02-messages-signals-and-timers.md](02-messages-signals-and-timers.md) |
-| 3. Panel/sysvar | 控件、绑定、数据流、车速联动、CAN 基础 | [03-panel-sysvars-and-can-basics.md](03-panel-sysvars-and-can-basics.md) |
-| 4. DBC/CANoe | DBC 八步、属性、Intel/Motorola、排查 | [04-canoe-dbc-and-scenarios.md](04-canoe-dbc-and-scenarios.md) |
-| 5. AI 协作 | 五类错误、审查清单、Trace 验证 | [05-ai-assisted-capl.md](05-ai-assisted-capl.md) |
+| 1. 事件模型 | 无 main、事件块、variables、控制流、函数 | [01-事件模型与语法(event-model-and-syntax).md](<01-事件模型与语法(event-model-and-syntax).md>) |
+| 2. 报文/信号/定时器 | `message`、`output`、`$Signal`、Factor/Offset、`msTimer` | [02-报文信号与定时器(messages-signals-and-timers).md](<02-报文信号与定时器(messages-signals-and-timers).md>) |
+| 3. Panel/sysvar | 控件、绑定、数据流、车速联动、CAN 基础 | [03-Panel系统变量与CAN基础(panel-sysvars-and-can-basics).md](<03-Panel系统变量与CAN基础(panel-sysvars-and-can-basics).md>) |
+| 4. DBC/CANoe | DBC 八步、属性、Intel/Motorola、排查 | [04-CANoe-DBC与场景(canoe-dbc-and-scenarios).md](<04-CANoe-DBC与场景(canoe-dbc-and-scenarios).md>) |
+| 5. AI 协作 | 五类错误、审查清单、Trace 验证 | [05-AI辅助CAPL(ai-assisted-capl).md](<05-AI辅助CAPL(ai-assisted-capl).md>) |
 
 ## 3. 运行前提
 
@@ -34,11 +34,11 @@
 
 | 文件 | 内容 |
 |---|---|
-| [01-event-model-and-syntax.md](01-event-model-and-syntax.md) | 事件驱动、六类事件、variables、数据类型、控制流、CAPL vs C |
-| [02-messages-signals-and-timers.md](02-messages-signals-and-timers.md) | 报文/信号、`output`、`$Signal`、raw/physical、`msTimer`、周期/超时 |
-| [03-panel-sysvars-and-can-basics.md](03-panel-sysvars-and-can-basics.md) | Panel 控件/绑定、sysvar、数据流、车速联动、通道/波特率/采样点 |
-| [04-canoe-dbc-and-scenarios.md](04-canoe-dbc-and-scenarios.md) | DBC 八步、属性、Intel/Motorola、CANoe 配置、发不出排查 |
-| [05-ai-assisted-capl.md](05-ai-assisted-capl.md) | AI 五类错误、审查清单、提示词模板、Trace 验证 |
+| [01-事件模型与语法(event-model-and-syntax).md](<01-事件模型与语法(event-model-and-syntax).md>) | 事件驱动、六类事件、variables、数据类型、控制流、CAPL vs C |
+| [02-报文信号与定时器(messages-signals-and-timers).md](<02-报文信号与定时器(messages-signals-and-timers).md>) | 报文/信号、`output`、`$Signal`、raw/physical、`msTimer`、周期/超时 |
+| [03-Panel系统变量与CAN基础(panel-sysvars-and-can-basics).md](<03-Panel系统变量与CAN基础(panel-sysvars-and-can-basics).md>) | Panel 控件/绑定、sysvar、数据流、车速联动、通道/波特率/采样点 |
+| [04-CANoe-DBC与场景(canoe-dbc-and-scenarios).md](<04-CANoe-DBC与场景(canoe-dbc-and-scenarios).md>) | DBC 八步、属性、Intel/Motorola、CANoe 配置、发不出排查 |
+| [05-AI辅助CAPL(ai-assisted-capl).md](<05-AI辅助CAPL(ai-assisted-capl).md>) | AI 五类错误、审查清单、提示词模板、Trace 验证 |
 
 ## 5. 能力边界
 

@@ -7,7 +7,7 @@
 - 读者背景：PC 自动化测试平台用 ADB 推送设备端 helper、保持 shell、做端口转发、拉回结果；日常也在 TBOX、记录仪类设备上手动敲命令排查。
 - 目标：会选命令；在 Windows 上把引号、重定向、退出码处理对；分清「仅 Android」和「嵌入式 Linux」两套命令；能把 TBOX 巡检固化成可复用的命令模板。
 - 约定：`<serial>`、`192.0.2.10`、`/data/local/tmp`、`helper` 都是占位；本机 shell 区分 PowerShell 与 CMD，设备端可能是 BusyBox 或 toybox。
-- 配套：[01-adb-architecture-and-setup.md](01-adb-architecture-and-setup.md) 讲连接；03 讲文件、日志与证据；04 讲端口转发与自动化；05 讲排障；06 讲脚本封装。
+- 配套：[01-ADB架构与配置(adb-architecture-and-setup).md](<01-ADB架构与配置(adb-architecture-and-setup).md>) 讲连接；03 讲文件、日志与证据；04 讲端口转发与自动化；05 讲排障；06 讲脚本封装。
 
 ## 2. 核心内容
 

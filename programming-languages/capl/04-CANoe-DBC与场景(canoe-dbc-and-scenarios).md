@@ -8,7 +8,7 @@
 - DBC 是 CAPL 的符号来源，也是 raw 与物理值换算规则的唯一出处；CANoe 配置决定报文能不能真的上总线。
 - 内容：DBC 八步、关键属性、Intel/Motorola 字节序、CANoe 四项配置、报文发不出去的四步排查。
 - 所有 DBC 片段、ID、信号名都是通用占位；实际工程必须用被测件对应版本的数据库。
-- CAN 物理层（终端、位时序、采样点原理）见 [CAN 总线基础](../../bus-protocols/01-can-basics.md)，界面与 sysvar 见 [Panel 与系统变量](03-panel-sysvars-and-can-basics.md)。
+- CAN 物理层（终端、位时序、采样点原理）见 [CAN 总线基础](<../../bus-protocols/01-CAN基础(can-basics).md>)，界面与 sysvar 见 [Panel 与系统变量](<03-Panel系统变量与CAN基础(panel-sysvars-and-can-basics).md>)。
 
 ## 2. 核心内容
 

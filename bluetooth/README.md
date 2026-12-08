@@ -36,14 +36,14 @@
 
 | 文件 | 内容 | 测试相关度 |
 |---|---|---|
-| [01-bluetooth-basics.md](01-bluetooth-basics.md) | Classic/BLE、射频拓扑、协议栈、Profile、配对绑定 | 高 |
-| [02-pairing-and-reconnect.md](02-pairing-and-reconnect.md) | 配对、绑定、SDP、回连、多设备、兼容性 | 高 |
-| [03-hfp-phone.md](03-hfp-phone.md) | HFP/PBAP、SLC、AT 命令、通话状态、音频路由 | 高 |
-| [04-a2dp-music.md](04-a2dp-music.md) | A2DP/AVRCP、codec、绝对音量、元数据、卡顿 | 高 |
-| [05-audio-focus-and-routing.md](05-audio-focus-and-routing.md) | 音频焦点、打断矩阵、恢复与路由 | 高 |
-| [06-bluetooth-testing.md](06-bluetooth-testing.md) | 分层测试、工具链、兼容性、证据 | 高 |
-| [07-bluetooth-troubleshooting.md](07-bluetooth-troubleshooting.md) | 分层定界、四类高频症状、HCI 日志 | 高 |
-| [glossary.md](glossary.md) | 术语速查 | 工具 |
+| [01-蓝牙基础(bluetooth-basics).md](<01-蓝牙基础(bluetooth-basics).md>) | Classic/BLE、射频拓扑、协议栈、Profile、配对绑定 | 高 |
+| [02-配对与回连(pairing-and-reconnect).md](<02-配对与回连(pairing-and-reconnect).md>) | 配对、绑定、SDP、回连、多设备、兼容性 | 高 |
+| [03-蓝牙电话(hfp-phone).md](<03-蓝牙电话(hfp-phone).md>) | HFP/PBAP、SLC、AT 命令、通话状态、音频路由 | 高 |
+| [04-蓝牙音乐(a2dp-music).md](<04-蓝牙音乐(a2dp-music).md>) | A2DP/AVRCP、codec、绝对音量、元数据、卡顿 | 高 |
+| [05-音频焦点与路由(audio-focus-and-routing).md](<05-音频焦点与路由(audio-focus-and-routing).md>) | 音频焦点、打断矩阵、恢复与路由 | 高 |
+| [06-蓝牙测试(bluetooth-testing).md](<06-蓝牙测试(bluetooth-testing).md>) | 分层测试、工具链、兼容性、证据 | 高 |
+| [07-蓝牙排障(bluetooth-troubleshooting).md](<07-蓝牙排障(bluetooth-troubleshooting).md>) | 分层定界、四类高频症状、HCI 日志 | 高 |
+| [99-术语表(glossary).md](<99-术语表(glossary).md>) | 术语速查 | 工具 |
 
 ## 3. Profile 速查
 

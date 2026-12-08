@@ -8,7 +8,7 @@
 - 这一篇把链路拆成四段：Panel 控件、系统变量（sysvar）、CAPL 逻辑、DBC 信号/报文，每段都回答：干什么、怎么接、哪里容易错。
 - 再补齐 Panel 以外的 CAN 基础：通道映射、波特率、采样点、120 Ω 终端电阻、DBC 是什么。
 - 目标不是背控件属性，而是拿到 AI 生成的 Panel/sysvar/信号代码，能说清“值从哪来、到哪去、凭什么信”。
-- CAN 物理层和位时序细节见 [CAN 总线基础](../../bus-protocols/01-can-basics.md)，这里只讲调试时要核对什么。
+- CAN 物理层和位时序细节见 [CAN 总线基础](<../../bus-protocols/01-CAN基础(can-basics).md>)，这里只讲调试时要核对什么。
 
 ## 2. 核心内容
 
@@ -146,7 +146,7 @@ on timer t200
 
 - `accPedal` / `brkPedal` / `gearPos` 由 2.3 的 sysvar 事件更新，不要在定时器里再赋初值；其余信号同理赋值。
 - 积分系数必须能对上量纲：AI 给出的“魔数”要能写出 `Δv = a × 3.6 × Δt` 的推导，否则大概率是拍的。
-- `setTimer` 是单次触发，`on timer` 里忘记重装是“只发一帧”的头号原因；报文周期由这个定时器决定，和 DBC 的 `GenMsgCycleTime` 是两回事——属性只是给工具和 DUT 的约定，CAPL 仿真节点仍要自己 `output()`（详见 [DBC 与 CANoe 配置](04-canoe-dbc-and-scenarios.md)）。
+- `setTimer` 是单次触发，`on timer` 里忘记重装是“只发一帧”的头号原因；报文周期由这个定时器决定，和 DBC 的 `GenMsgCycleTime` 是两回事——属性只是给工具和 DUT 的约定，CAPL 仿真节点仍要自己 `output()`（详见 [DBC 与 CANoe 配置](<04-CANoe-DBC与场景(canoe-dbc-and-scenarios).md>)）。
 - GPS 的 4.99e-7 是赤道附近的近似，高纬度、长距离要乘 `cos(lat)` 并考虑地球曲率，不能直接套。
 
 ### 2.6 Panel 布局分区与 CAN 基础
