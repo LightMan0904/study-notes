@@ -13,7 +13,7 @@
 | [bluetooth](bluetooth/) | 蓝牙与车载音频 | 已整理（配对/回连、HFP/PBAP、A2DP/AVRCP、音频焦点、测试排障） |
 | [linux](linux/) | Linux 使用与排错 | 已整理（命令与排错） |
 | [adb](adb/) | ADB 调试与自动化 | 已整理（TBOX/车机） |
-| [tools](tools/) | 常用工具与效率方法 | 已整理（tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO、工具组合） |
+| [tools](tools/) | 常用工具与效率方法 | 已整理（tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO、工具组合、AI 辅助方法） |
 | [power-management](power-management/) | 电源管理 | 已整理（架构/信号、状态机、休眠唤醒、MCU 时序、电压、功耗、测试） |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
@@ -40,3 +40,4 @@
 - 2026-12-08：笔记文件统一改为 `x-中文(英文).md` 命名（目录 README 保留）
 - 2026-12-09：新增 tools/ 工具笔记（tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO、工具组合）
 - 2026-12-09：tools/ 新增 AI 辅助生成仿真资产（DBC/CAPL/Panel）实战篇：链路、六类坑、校验器与评审清单
+- 2026-12-10：tools/ 新增 AI 辅助 Vibe Coding 方法论：从 0 落地测试工具、证据驱动协作与避坑清单

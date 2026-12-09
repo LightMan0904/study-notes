@@ -1,6 +1,6 @@
 # 常用测试工具（车载测试向）
 
-> 范围：tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO 的核心功能、关键参数、操作步骤和实战定位。
+> 范围：tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO 的核心功能、关键参数、操作步骤和实战定位；以及 AI 辅助生成仿真资产、AI Vibe Coding 方法论。
 > 只记录通用工具用法和匿名化场景；不含公司自研工具、客户/项目/车型、真实 DBC/日志/pcap/IP/MAC/VIN、软件截图或 license。
 
 ## 1. 这套资料怎么用
@@ -15,7 +15,7 @@
 
 推荐顺序：
 
-`README` → `01`（网络）→ `02`（串口）→ `03`（CANoe 数据面）→ `04`（CANoe 控制/自动化）→ `07`（用 AI 批量产出仿真资产）→ `05`（ZCANPRO）→ `06`（工具组合）→ `99`（术语）
+`README` → `01`（网络）→ `02`（串口）→ `03`（CANoe 数据面）→ `04`（CANoe 控制/自动化）→ `07`（用 AI 批量产出仿真资产）→ `08`（AI Vibe Coding 方法论）→ `05`（ZCANPRO）→ `06`（工具组合）→ `99`（术语）
 
 ## 2. 文件索引
 
@@ -28,6 +28,7 @@
 | [05-ZCANPRO录制回放与触发(zcanpro).md](<05-ZCANPRO录制回放与触发(zcanpro).md>) | ZCANPRO | 设备管理、收发/过滤、录制回放、触发配置、诊断 |
 | [06-工具组合与设备平台定界(toolchain-triage).md](<06-工具组合与设备平台定界(toolchain-triage).md>) | 组合 | 现象→工具矩阵、两端抓包、多源时间对齐、证据包、补充工具 |
 | [07-AI辅助生成仿真资产(ai-assisted-simulation-assets).md](<07-AI辅助生成仿真资产(ai-assisted-simulation-assets).md>) | CANoe + AI | 矩阵→DBC/CAPL/Panel 的链路、六类坑、校验器设计、AI 协作与评审清单 |
+| [08-AI辅助VibeCoding方法论(ai-vibe-coding-methodology).md](<08-AI辅助VibeCoding方法论(ai-vibe-coding-methodology).md>) | AI + 测试工程 | 从 0 落地工具的阶段、证据驱动协作循环、真实案例与避坑清单 |
 | [99-术语表(glossary).md](<99-术语表(glossary).md>) | — | 工具/格式/协议术语速查 |
 
 ## 3. 现象 → 工具矩阵
