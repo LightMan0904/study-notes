@@ -39,3 +39,4 @@
 - 2026-12-08：新增 power-management/ 电源管理资料（架构/信号、状态机、休眠唤醒、MCU 时序、电压、功耗、上下电数据、测试）
 - 2026-12-08：笔记文件统一改为 `x-中文(英文).md` 命名（目录 README 保留）
 - 2026-12-09：新增 tools/ 工具笔记（tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO、工具组合）
+- 2026-12-09：tools/ 新增 AI 辅助生成仿真资产（DBC/CAPL/Panel）实战篇：链路、六类坑、校验器与评审清单

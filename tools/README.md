@@ -15,7 +15,7 @@
 
 推荐顺序：
 
-`README` → `01`（网络）→ `02`（串口）→ `03`（CANoe 数据面）→ `04`（CANoe 控制/自动化）→ `05`（ZCANPRO）→ `06`（工具组合）→ `99`（术语）
+`README` → `01`（网络）→ `02`（串口）→ `03`（CANoe 数据面）→ `04`（CANoe 控制/自动化）→ `07`（用 AI 批量产出仿真资产）→ `05`（ZCANPRO）→ `06`（工具组合）→ `99`（术语）
 
 ## 2. 文件索引
 
@@ -27,6 +27,7 @@
 | [04-CANoe诊断CAPL-Panel与DBC(canoe-diagnostics-capl-panel-dbc).md](<04-CANoe诊断CAPL-Panel与DBC(canoe-diagnostics-capl-panel-dbc).md>) | CANoe | UDS 诊断、CAPL、Panel、DBC、AI 辅助与审查 |
 | [05-ZCANPRO录制回放与触发(zcanpro).md](<05-ZCANPRO录制回放与触发(zcanpro).md>) | ZCANPRO | 设备管理、收发/过滤、录制回放、触发配置、诊断 |
 | [06-工具组合与设备平台定界(toolchain-triage).md](<06-工具组合与设备平台定界(toolchain-triage).md>) | 组合 | 现象→工具矩阵、两端抓包、多源时间对齐、证据包、补充工具 |
+| [07-AI辅助生成仿真资产(ai-assisted-simulation-assets).md](<07-AI辅助生成仿真资产(ai-assisted-simulation-assets).md>) | CANoe + AI | 矩阵→DBC/CAPL/Panel 的链路、六类坑、校验器设计、AI 协作与评审清单 |
 | [99-术语表(glossary).md](<99-术语表(glossary).md>) | — | 工具/格式/协议术语速查 |
 
 ## 3. 现象 → 工具矩阵
@@ -100,3 +101,4 @@
 ## 8. 更新记录
 
 - 2026-12-09：新增 tools/ 工具笔记（tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO、工具组合）。
+- 2026-12-09：新增 07 篇 AI 辅助生成仿真资产（矩阵→DBC/CAPL/Panel 链路、六类坑、校验器设计、评审清单）。
