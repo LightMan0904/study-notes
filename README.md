@@ -16,6 +16,7 @@
 | [tools](tools/) | 常用工具与效率方法 | 已整理（tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO、工具组合、AI 辅助方法） |
 | [power-management](power-management/) | 电源管理 | 已整理（架构/信号、状态机、休眠唤醒、MCU 时序、电压、功耗、测试） |
 | [ota](ota/) | OTA 升级 | 已整理（架构/包、下载、安全、条件、安装回滚、上报、测试、主机厂方案） |
+| [test-foundations](test-foundations/) | 测试基础与问题定位 | 已整理（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能） |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准索引与学习摘要 | 已建索引 |
@@ -43,3 +44,4 @@
 - 2026-12-09：tools/ 新增 AI 辅助生成仿真资产（DBC/CAPL/Panel）实战篇：链路、六类坑、校验器与评审清单
 - 2026-12-10：tools/ 新增 AI 辅助 Vibe Coding 方法论：从 0 落地测试工具、证据驱动协作与避坑清单
 - 2026-12-10：新增 ota/ OTA 升级资料（架构、包/版本、下载、安全、条件/电源、安装/回滚、上报/监控、测试、主机厂方案）
+- 2026-12-10：新增 test-foundations/ 测试基础与问题定位资料（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能）
