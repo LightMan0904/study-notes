@@ -166,6 +166,8 @@ mqtt || doip
 
 ### 3.3 场景一：OTA 下载失败
 
+> OTA 下载/断点续传的完整流程见 [OTA 下载与断点续传](<../ota/03-下载与断点续传(download-and-resume).md>)；这里只讲抓包定界。
+
 - 先看 DNS：`dns.qry.name` 是否有 query、response code 是否 0、是否解析到预期地址。
 - 再看 TCP 443：SYN 是否有 SYN-ACK；反复 SYN 重传通常是链路/防火墙/NAT。
 - 看 TLS：SNI 是否是预期域名、证书链是否完整、是否过期、是否有 `unknown ca` 告警。
