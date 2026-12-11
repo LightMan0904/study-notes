@@ -20,7 +20,7 @@
 | [adas-parking](adas-parking/) | HAP 高级泊车 | 已整理（APA/RPA、记忆泊车、AVP、感知、规控安全、HMI、测试、OEM/供应链） |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
-| [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准索引与学习摘要 | 已建索引 |
+| [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准、协议与合规 | 已整理（标准地图、记录仪、808、1076/1078、苏标、联调、合规测试） |
 
 ## 写作约定
 
@@ -47,3 +47,4 @@
 - 2026-12-10：新增 ota/ OTA 升级资料（架构、包/版本、下载、安全、条件/电源、安装/回滚、上报/监控、测试、主机厂方案）
 - 2026-12-10：新增 test-foundations/ 测试基础与问题定位资料（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能）
 - 2026-12-11：新增 adas-parking/ HAP 高级泊车资料（全景、感知、APA/RPA、记忆泊车、AVP、规控安全、HMI、测试、OEM/供应链）
+- 2026-12-11：commercial-vehicle-standards/ 从标准索引扩展为商用车协议与合规资料（GB/T 19056、JT/T 794/808/1076/1078、苏标/江苏地标、联调、合规测试）
