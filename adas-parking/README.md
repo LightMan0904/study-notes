@@ -85,6 +85,7 @@
 
 - 测试方法与证据链：[test-foundations/08](<../test-foundations/08-问题定位与证据链(problem-triage-and-evidence).md>)。
 - 工具组合与数据采集：[tools/06](<../tools/06-工具组合与设备平台定界(toolchain-triage).md>)。
+- 智驾与机器人跨域对比（感知-规划-控制、测试方法、安全标准、能力迁移）：[adas-vs-robotics](<../adas-vs-robotics/README.md>)。
 - CAN/诊断：[bus-protocols/04](<../bus-protocols/04-CAN传输层与UDS(can-tp-and-uds).md>)。
 - 电源/电压：[power-management/05](<../power-management/05-电压与电气鲁棒性(voltage-and-electrical-robustness).md>)。
 - 本目录只讲泊车系统本身，不重复工具命令和测试基础模板。

@@ -19,6 +19,7 @@
 | [test-foundations](test-foundations/) | 测试基础与问题定位 | 已整理（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能） |
 | [adas-parking](adas-parking/) | HAP 高级泊车 | 已整理（APA/RPA、记忆泊车、AVP、感知、规控安全、HMI、测试、OEM/供应链） |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
+| [adas-vs-robotics](adas-vs-robotics/) | 智驾 vs 机器人 | 已整理（链路、传感器、定位、规控、中间件、测试、安全、能力迁移） |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准、协议与合规 | 已整理（标准地图、记录仪、808、1076/1078、苏标、联调、合规测试） |
 
@@ -48,3 +49,4 @@
 - 2026-12-10：新增 test-foundations/ 测试基础与问题定位资料（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能）
 - 2026-12-11：新增 adas-parking/ HAP 高级泊车资料（全景、感知、APA/RPA、记忆泊车、AVP、规控安全、HMI、测试、OEM/供应链）
 - 2026-12-11：commercial-vehicle-standards/ 从标准索引扩展为商用车协议与合规资料（GB/T 19056、JT/T 794/808/1076/1078、苏标/江苏地标、联调、合规测试）
+- 2026-12-11：新增 adas-vs-robotics/ 智驾与机器人跨域对比（感知-规划-控制链路、传感器、定位建图、规控执行、中间件、测试方法、安全标准、能力迁移）

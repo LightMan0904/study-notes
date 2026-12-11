@@ -57,6 +57,8 @@
 | 日志时间对齐、时钟 | bag 时间戳、`use_sim_time`、`--clock` | 回放与仿真要注意时钟源，否则时序结论会错 |
 | 拔线 / 丢帧 / 异常注入 | 杀节点、QoS 不匹配、`ROS_DOMAIN_ID` 隔离 | DDS 默认尽力发现，网络 / 组播问题很常见 |
 
+更系统的跨域对比（感知-规划-控制、测试方法、安全标准、能力迁移）：[adas-vs-robotics](<../adas-vs-robotics/README.md>)。本目录继续保留 ROS2 入门和测试手册，不重复跨域内容。
+
 ## 5. 写作与引用约定
 
 - 一篇笔记一个 Markdown 文件，文件名使用 `x-中文(英文).md`，例如 `01-ROS2介绍与安装(ros2-intro-and-install).md`。
