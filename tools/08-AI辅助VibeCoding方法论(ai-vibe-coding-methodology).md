@@ -1,6 +1,7 @@
 # AI 辅助 Vibe Coding 方法论：从 0 落地一个测试工具
 
 > 更新：2026-12-10 ｜ 标签：AI 协作、Vibe Coding、测试工具、日志分析、性能优化、发布工程 ｜ 适用：测试工程师 / AI 辅助开发入门与复盘
+> AI 总目录：[ai-assisted-testing](../ai-assisted-testing/README.md)
 
 ## 1. 这一篇讲什么
 

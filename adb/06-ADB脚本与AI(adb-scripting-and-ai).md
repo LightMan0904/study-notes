@@ -1,6 +1,7 @@
 # ADB 脚本化与 AI 辅助：把命令变成可靠、可清理的 Python 自动化
 
 > 更新：2026-12-08 ｜ 标签：ADB, Python, 自动化, AI 协作, 超时与清理 ｜ 适用：Windows + platform-tools；设备为嵌入式 Linux（Android 专属处单独标注）
+> AI 总目录：[ai-assisted-testing](../ai-assisted-testing/README.md)
 
 ## 1. 这一篇讲什么
 

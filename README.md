@@ -17,6 +17,7 @@
 | [power-management](power-management/) | 电源管理 | 已整理（架构/信号、状态机、休眠唤醒、MCU 时序、电压、功耗、测试） |
 | [ota](ota/) | OTA 升级 | 已整理（架构/包、下载、安全、条件、安装回滚、上报、测试、主机厂方案） |
 | [test-foundations](test-foundations/) | 测试基础与问题定位 | 已整理（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能） |
+| [ai-assisted-testing](ai-assisted-testing/) | AI 辅助测试与工程 | 已整理（总目录、Prompt、测试设计、代码/脚本、仿真资产、验证证据、安全隐私、工具工作流） |
 | [adas-parking](adas-parking/) | HAP 高级泊车 | 已整理（APA/RPA、记忆泊车、AVP、感知、规控安全、HMI、测试、OEM/供应链） |
 | [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
 | [adas-vs-robotics](adas-vs-robotics/) | 智驾 vs 机器人 | 已整理（链路、传感器、定位、规控、中间件、测试、安全、能力迁移） |
@@ -50,3 +51,4 @@
 - 2026-12-11：新增 adas-parking/ HAP 高级泊车资料（全景、感知、APA/RPA、记忆泊车、AVP、规控安全、HMI、测试、OEM/供应链）
 - 2026-12-11：commercial-vehicle-standards/ 从标准索引扩展为商用车协议与合规资料（GB/T 19056、JT/T 794/808/1076/1078、苏标/江苏地标、联调、合规测试）
 - 2026-12-11：新增 adas-vs-robotics/ 智驾与机器人跨域对比（感知-规划-控制链路、传感器、定位建图、规控执行、中间件、测试方法、安全标准、能力迁移）
+- 2026-12-14：新增 ai-assisted-testing/ AI 辅助测试总目录（Prompt、测试设计、代码/脚本、仿真资产、验证证据、安全隐私、工具工作流）

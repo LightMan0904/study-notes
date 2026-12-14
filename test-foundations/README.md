@@ -69,7 +69,7 @@
 - OTA：看 [ota](../ota/README.md)；09 只讲非功能视角，不重复全链路。
 - 总线/诊断：看 [bus-protocols](../bus-protocols/README.md)。
 - 蓝牙/ADB：看 [bluetooth](../bluetooth/README.md)、[adb](../adb/README.md)。
-- AI 辅助：看 [tools](../tools/README.md) 的 AI 笔记；03/04 只讲测试设计中的使用边界。
+- AI 辅助：看 [tools](../tools/README.md) 的 AI 笔记和 [AI 辅助测试总目录](../ai-assisted-testing/README.md)；03/04 只讲测试设计中的使用边界。
 
 ## 5. 模板清单
 

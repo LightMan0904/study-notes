@@ -1,6 +1,7 @@
 # AI 辅助 Python：生成的脚本要能读懂、能审查、能验证
 
 > 更新：2026-12-08 ｜ 标签：AI 协作, 代码审查, Python/CAPL ｜ 适用：借助 AI 生成测试脚本的工程师
+> AI 总目录：[ai-assisted-testing](../../ai-assisted-testing/README.md)
 
 ## 1. 这一篇讲什么
 

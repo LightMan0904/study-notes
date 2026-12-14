@@ -1,6 +1,7 @@
 # AI 辅助生成 CANoe 仿真资产（DBC / CAPL / Panel）：链路、坑与校验
 
 > 更新：2026-12-09 ｜ 标签：CANoe, DBC, CAPL, Panel, 信号仿真, AI 辅助, 校验器 ｜ 适用：车载测试 / 工具链建设 / AI 协作 / 面试自检
+> AI 总目录：[ai-assisted-testing](../ai-assisted-testing/README.md)
 
 ## 1. 这一篇讲什么
 

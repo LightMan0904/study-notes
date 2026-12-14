@@ -51,6 +51,8 @@
 5. **验证**：Python 用 `py_compile`/pytest/已知正确答案对照；CAPL 用 CANoe 编译 + Trace 原始字节/车架。
 6. **记录**：保留提示词、依赖版本、验证命令和结果，方便下次复用。
 
+> AI 总目录：[ai-assisted-testing](../ai-assisted-testing/README.md)，把语言层的 AI 协作与测试设计、验证证据、安全边界串起来。
+
 ## 5. 能力边界与学习路径
 
 | 层级 | Python | CAPL |

@@ -56,6 +56,8 @@ PC GUI ──adb push──► 设备 /data/local/tmp/helper
 | [05-ADB排障(troubleshooting).md](<05-ADB排障(troubleshooting).md>) | 设备不在/unauthorized/offline/5037/版本/权限/端口/Windows |
 | [06-ADB脚本与AI(adb-scripting-and-ai).md](<06-ADB脚本与AI(adb-scripting-and-ai).md>) | Python 封装、超时/清理、AI 生成 ADB 脚本审查 |
 
+> AI 总目录：[ai-assisted-testing](../ai-assisted-testing/README.md)，包含代码/脚本、验证证据和安全边界。
+
 ## 5. 常用命令速查
 
 | 目的 | 命令 | 说明 |

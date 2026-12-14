@@ -98,6 +98,7 @@
 - 串口注意 RS232/TTL 电平、TX/RX 交叉、共地、DTR/RTS 复位、流控、编码。
 - 台架/实车操作注意：不要随意发模拟报文、诊断/刷写要有授权和回滚、电源/短路/总线故障注入要限流隔离。
 - AI 辅助：不把公司 DBC/Panel/日志/代码贴公共 AI；AI 生成的 CAPL/XML/DBC 必须人工审查、编译、Trace 验证。
+- AI 总目录：[ai-assisted-testing](../ai-assisted-testing/README.md)，汇总 Prompt、测试设计、代码/脚本、仿真资产、验证证据、安全隐私与工作流。
 
 ## 8. 更新记录
 
