@@ -95,6 +95,7 @@
 - 测试方法与证据链：[test-foundations/08](<../test-foundations/08-问题定位与证据链(problem-triage-and-evidence).md>)。
 - 网络抓包：[tools/01](<../tools/01-网络抓包与定位(tcpdump-wireshark).md>)。
 - CAN/诊断：[bus-protocols/04](<../bus-protocols/04-CAN传输层与UDS(can-tp-and-uds).md>)。
+- TBOX 产品/同行/市场/集成：[tbox-telematics](../tbox-telematics/README.md)；本目录仍聚焦协议与合规，不重复 TBOX 系统层。
 - 本目录只讲商用车标准/协议/合规，不重复通用测试基础和工具命令。
 
 ## 7. 隐私与写作约定

@@ -112,6 +112,7 @@
 - 主机厂方案只引用官方公开页面/手册；不逆向、不写内部架构、不把营销话术当结论。
 - 不复制真实包、URL、哈希、日志、截图、VIN、IP；需要示例时用 `example.com`、`DemoECU`、`0x100`。
 - 不配图片；架构、状态机、时序用表格和文本图。
+- TBOX 产品/集成/同行：见 [tbox-telematics](../tbox-telematics/README.md)；本目录只讲 OTA 全链路，不重复 TBOX 系统层。
 
 ## 8. 更新记录
 

@@ -23,6 +23,7 @@
 | [adas-vs-robotics](adas-vs-robotics/) | 智驾 vs 机器人 | 已整理（链路、传感器、定位、规控、中间件、测试、安全、能力迁移） |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准、协议与合规 | 已整理（标准地图、记录仪、808、1076/1078、苏标、联调、合规测试） |
+| [tbox-telematics](tbox-telematics/) | 商用车 TBOX 与车联网 | 已整理（产品图谱、匿名同行对比、乘用车公开方案、合规、趋势、市场/路线、集成/测试） |
 
 ## 写作约定
 
@@ -52,3 +53,4 @@
 - 2026-12-11：commercial-vehicle-standards/ 从标准索引扩展为商用车协议与合规资料（GB/T 19056、JT/T 794/808/1076/1078、苏标/江苏地标、联调、合规测试）
 - 2026-12-11：新增 adas-vs-robotics/ 智驾与机器人跨域对比（感知-规划-控制链路、传感器、定位建图、规控执行、中间件、测试方法、安全标准、能力迁移）
 - 2026-12-14：新增 ai-assisted-testing/ AI 辅助测试总目录（Prompt、测试设计、代码/脚本、仿真资产、验证证据、安全隐私、工具工作流）
+- 2026-12-14：新增 tbox-telematics/ 商用车 TBOX 与车联网资料（产品图谱、匿名同行对比、乘用车公开方案、合规、趋势、市场/路线、记录仪/屏类集成、测试）

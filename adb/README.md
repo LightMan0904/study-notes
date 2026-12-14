@@ -87,6 +87,7 @@ PC GUI ──adb push──► 设备 /data/local/tmp/helper
 - 不把真实序列号、IP/MAC、设备日志、客户路径贴进公共仓库或外部群；对外材料先脱敏。
 - `adb forward --remove-all` 会影响同机其他 adb 会话，团队共用台架时先 `--list` 再删。
 - 本目录命令以 platform-tools 通用行为为准；设备侧 `adbd` 的版本/权限/命令集差异，以实际 `adb shell` 和 `adb help` 为准。
+- TBOX 产品/集成/测试：见 [tbox-telematics](../tbox-telematics/README.md)；ADB 只作为调试通道。
 
 ## 7. 更新记录
 
