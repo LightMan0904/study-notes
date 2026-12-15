@@ -263,7 +263,7 @@
 4. 兼容性组合几百种，怎么选必测组合？—— 提示：市场占比、风险、历史缺陷、pairwise 补组合。
 5. 升级验签失败却只看到“返回成功”，为什么还要专门测拒绝路径？—— 提示：失败是否阻断、防降级、审计上报；机制见 OTA 篇。
 
-> TBOX 产品/市场/集成测试：见 [tbox-telematics](../tbox-telematics/README.md)；本篇只讲通用非功能测试方法。
+> TBOX 产品/市场/集成测试：见 [tbox-telematics](../tbox-telematics/README.md)；座舱/智驾/机器人专项横向对比：见 [cross-domain](<cross-domain/README.md>)；本篇只讲通用非功能测试方法。
 
 ## 6. 参考
 

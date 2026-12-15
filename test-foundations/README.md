@@ -18,6 +18,7 @@
 | 版本紧、要取舍 | 02 → 07 → 06 |
 | 线上/现场问题定位 | 08 → 05 → 06 |
 | 做性能/稳定性/兼容性 | 09 → 02 → 07 |
+| 做座舱/智驾/机器人专项横向对比 | 09 → [cross-domain](cross-domain/README.md) |
 | 带新人/做评审 | 01 → 04 → 07 |
 
 **按问题查**：
@@ -47,6 +48,7 @@
 | [07-覆盖率度量与测试报告(coverage-metrics-reporting).md](<07-覆盖率度量与测试报告(coverage-metrics-reporting).md>) | 覆盖层次、度量口径、报告模板、遗留风险、复盘 |
 | [08-问题定位与证据链(problem-triage-and-evidence).md](<08-问题定位与证据链(problem-triage-and-evidence).md>) | 定界、时间对齐、L1–L5、成功/失败对照、交接单 |
 | [09-非功能与专项测试(non-functional-testing).md](<09-非功能与专项测试(non-functional-testing).md>) | 性能、稳定性、兼容性、可靠性、安全/隐私 |
+| [cross-domain/](cross-domain/) | 座舱/智驾/机器人专项测试横向对比（性能、兼容、稳定、可靠、安全隐私、静态动态、证据链） |
 | [99-术语表(glossary).md](<99-术语表(glossary).md>) | 测试术语速查 |
 
 ## 3. 和工作整理的对应

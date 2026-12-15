@@ -231,6 +231,8 @@
 5. 一份可签收的回归证据包应包含什么？时间对齐在其中起什么作用？
    **提示**：版本配置 + 场景用例 + 真值 + 原始数据 + 判据 + 问题回归；时间对齐保证多源可复算、结论可复现。
 
+> 三域（座舱/智驾/机器人）专项测试横向对比：见 [test-foundations/cross-domain](../test-foundations/cross-domain/README.md)。
+
 ## 6. 参考
 
 - ISO 26262 系列：道路车辆功能安全（框架与验证要求），以 ISO 官方最新版本为准：<https://www.iso.org/standards.html>

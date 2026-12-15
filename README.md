@@ -16,7 +16,7 @@
 | [tools](tools/) | 常用工具与效率方法 | 已整理（tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO、工具组合、AI 辅助方法） |
 | [power-management](power-management/) | 电源管理 | 已整理（架构/信号、状态机、休眠唤醒、MCU 时序、电压、功耗、测试） |
 | [ota](ota/) | OTA 升级 | 已整理（架构/包、下载、安全、条件、安装回滚、上报、测试、主机厂方案） |
-| [test-foundations](test-foundations/) | 测试基础与问题定位 | 已整理（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能） |
+| [test-foundations](test-foundations/) | 测试基础与问题定位 | 已整理（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能、座舱/智驾/机器人专项对比） |
 | [ai-assisted-testing](ai-assisted-testing/) | AI 辅助测试与工程 | 已整理（总目录、Prompt、测试设计、代码/脚本、仿真资产、验证证据、安全隐私、工具工作流） |
 | [adas-parking](adas-parking/) | HAP 高级泊车 | 已整理（APA/RPA、记忆泊车、AVP、感知、规控安全、HMI、测试、OEM/供应链） |
 | [robot-testing](robot-testing/) | 机器人测试 | 已整理（ROS2 入门、测试手册、常用总线） |
@@ -57,3 +57,4 @@
 - 2026-12-14：新增 tbox-telematics/ 商用车 TBOX 与车联网资料（产品图谱、匿名同行对比、乘用车公开方案、合规、趋势、市场/路线、记录仪/屏类集成、测试）
 - 2026-12-15：新增 robot-testing/robot-buses/ 机器人常用总线资料（CANopen、EtherCAT、Modbus、测试排查清单、术语表与待补充清单）
 - 2026-12-15：新增 usb/ USB 测试资料（基础/枚举/文件系统、音乐、图片/视频、行车录像、升级、兼容/供电、静态/动态、机器人、工具与排障）
+- 2026-12-15：test-foundations/cross-domain/ 新增汽车座舱/汽车智驾/机器人专项测试横向对比（性能、兼容、稳定、可靠、安全隐私、静态动态、证据链）

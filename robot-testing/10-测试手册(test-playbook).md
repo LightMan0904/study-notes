@@ -137,3 +137,4 @@ echo $ROS_LOG_DIR                    # 为空时在 ~/.ros/log
 - 只覆盖 ROS2 入门篇涉及的概念与工具；**不覆盖** Nav2 导航、MoveIt2 机械臂、MicroROS、真机安全（急停/限速/功能安全）。
 - 不涉及具体公司的测试流程、缺陷系统、报告模板；这些按所在团队要求执行。
 - 命令以 ROS2 Humble 为准；不同版本参数可能变化，执行前先 `ros2 <cmd> -h`。
+- 座舱/智驾/机器人专项测试横向对比（性能、兼容、稳定、可靠、安全隐私）：见 [test-foundations/cross-domain](../test-foundations/cross-domain/README.md)。
