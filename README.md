@@ -19,7 +19,7 @@
 | [test-foundations](test-foundations/) | 测试基础与问题定位 | 已整理（流程、策略、设计、用例、环境、缺陷、度量、定位、非功能） |
 | [ai-assisted-testing](ai-assisted-testing/) | AI 辅助测试与工程 | 已整理（总目录、Prompt、测试设计、代码/脚本、仿真资产、验证证据、安全隐私、工具工作流） |
 | [adas-parking](adas-parking/) | HAP 高级泊车 | 已整理（APA/RPA、记忆泊车、AVP、感知、规控安全、HMI、测试、OEM/供应链） |
-| [robot-testing](robot-testing/) | 机器人测试 | ROS2 入门笔记 |
+| [robot-testing](robot-testing/) | 机器人测试 | 已整理（ROS2 入门、测试手册、常用总线） |
 | [adas-vs-robotics](adas-vs-robotics/) | 智驾 vs 机器人 | 已整理（链路、传感器、定位、规控、中间件、测试、安全、能力迁移） |
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准、协议与合规 | 已整理（标准地图、记录仪、808、1076/1078、苏标、联调、合规测试） |
@@ -54,3 +54,4 @@
 - 2026-12-11：新增 adas-vs-robotics/ 智驾与机器人跨域对比（感知-规划-控制链路、传感器、定位建图、规控执行、中间件、测试方法、安全标准、能力迁移）
 - 2026-12-14：新增 ai-assisted-testing/ AI 辅助测试总目录（Prompt、测试设计、代码/脚本、仿真资产、验证证据、安全隐私、工具工作流）
 - 2026-12-14：新增 tbox-telematics/ 商用车 TBOX 与车联网资料（产品图谱、匿名同行对比、乘用车公开方案、合规、趋势、市场/路线、记录仪/屏类集成、测试）
+- 2026-12-15：新增 robot-testing/robot-buses/ 机器人常用总线资料（CANopen、EtherCAT、Modbus、测试排查清单、术语表与待补充清单）
