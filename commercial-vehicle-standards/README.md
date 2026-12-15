@@ -96,6 +96,7 @@
 - 网络抓包：[tools/01](<../tools/01-网络抓包与定位(tcpdump-wireshark).md>)。
 - CAN/诊断：[bus-protocols/04](<../bus-protocols/04-CAN传输层与UDS(can-tp-and-uds).md>)。
 - TBOX 产品/同行/市场/集成：[tbox-telematics](../tbox-telematics/README.md)；本目录仍聚焦协议与合规，不重复 TBOX 系统层。
+- 记录仪 USB 存储/导出/升级/文件系统：见 [usb](../usb/README.md)；本目录只讲记录仪标准与协议。
 - 本目录只讲商用车标准/协议/合规，不重复通用测试基础和工具命令。
 
 ## 7. 隐私与写作约定

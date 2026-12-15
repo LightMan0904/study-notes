@@ -24,6 +24,7 @@
 | [programming-languages](programming-languages/) | 编程语言（Python / CAPL） | Python / CAPL 笔记 |
 | [commercial-vehicle-standards](commercial-vehicle-standards/) | 商用车标准、协议与合规 | 已整理（标准地图、记录仪、808、1076/1078、苏标、联调、合规测试） |
 | [tbox-telematics](tbox-telematics/) | 商用车 TBOX 与车联网 | 已整理（产品图谱、匿名同行对比、乘用车公开方案、合规、趋势、市场/路线、集成/测试） |
+| [usb](usb/) | USB 测试 | 已整理（USB 基础、枚举/文件系统、音乐、图片/视频、录像、升级、兼容/供电、静态/动态、机器人、工具/排障） |
 
 ## 写作约定
 
@@ -55,3 +56,4 @@
 - 2026-12-14：新增 ai-assisted-testing/ AI 辅助测试总目录（Prompt、测试设计、代码/脚本、仿真资产、验证证据、安全隐私、工具工作流）
 - 2026-12-14：新增 tbox-telematics/ 商用车 TBOX 与车联网资料（产品图谱、匿名同行对比、乘用车公开方案、合规、趋势、市场/路线、记录仪/屏类集成、测试）
 - 2026-12-15：新增 robot-testing/robot-buses/ 机器人常用总线资料（CANopen、EtherCAT、Modbus、测试排查清单、术语表与待补充清单）
+- 2026-12-15：新增 usb/ USB 测试资料（基础/枚举/文件系统、音乐、图片/视频、行车录像、升级、兼容/供电、静态/动态、机器人、工具与排障）

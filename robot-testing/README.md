@@ -61,6 +61,8 @@
 
 更系统的跨域对比（感知-规划-控制、测试方法、安全标准、能力迁移）：[adas-vs-robotics](<../adas-vs-robotics/README.md>)。本目录继续保留 ROS2 入门和测试手册，不重复跨域内容。
 
+机器人 USB 相机/雷达/IMU/串口/Hub/ROS2 测试：[usb](../usb/README.md)。
+
 ## 5. 机器人常用总线（CANopen / EtherCAT / Modbus）
 
 机器人通信不只有 ROS2/DDS：关节伺服/IO、底盘/电池、充电/传感器等还常走现场总线。优先看：
