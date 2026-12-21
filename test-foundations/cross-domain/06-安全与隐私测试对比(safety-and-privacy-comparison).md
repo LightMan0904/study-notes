@@ -276,3 +276,5 @@
 - [ISO/IEC 27701:2025 隐私信息管理体系](https://www.iso.org/standard/27701) 与 [ISO 15008:2017 车载视觉信息显示人因要求](https://www.iso.org/standard/62784.html)：隐私管理与 HMI 人因的参考入口，具体适用条款按项目与官方文本核对。
 
 > 标准版本与状态会变化：本页只做测试视角整理，不替代标准原文，不构成合规/认证结论；引用、送检或发布前请到官方平台复核。
+>
+> 数字钥匙（BLE/UWB/NFC）的安全与攻防测试见 [digital-key/06](<../../digital-key/06-安全与攻防测试(security-and-attack-testing).md>)。

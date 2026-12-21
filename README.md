@@ -11,6 +11,7 @@
 |---|---|---|
 | [bus-protocols](bus-protocols/) | 总线与协议 | 已整理（CAN/CAN FD、LIN、车载以太网、DoIP、SOME/IP） |
 | [bluetooth](bluetooth/) | 蓝牙与车载音频 | 已整理（配对/回连、HFP/PBAP、A2DP/AVRCP、音频焦点、测试排障） |
+| [digital-key](digital-key/) | 汽车数字钥匙（BLE / UWB / NFC） | 已整理（全景、BLE、UWB、NFC、车控、安全、兼容/性能/稳定、自动化、测试设计、学习路径） |
 | [linux](linux/) | Linux 使用与排错 | 已整理（命令与排错） |
 | [adb](adb/) | ADB 调试与自动化 | 已整理（TBOX/车机） |
 | [tools](tools/) | 常用工具与效率方法 | 已整理（tcpdump/Wireshark、SecureCRT、CANoe、ZCANPRO、工具组合、AI 辅助方法） |
@@ -58,3 +59,4 @@
 - 2026-12-15：新增 robot-testing/robot-buses/ 机器人常用总线资料（CANopen、EtherCAT、Modbus、测试排查清单、术语表与待补充清单）
 - 2026-12-15：新增 usb/ USB 测试资料（基础/枚举/文件系统、音乐、图片/视频、行车录像、升级、兼容/供电、静态/动态、机器人、工具与排障）
 - 2026-12-15：test-foundations/cross-domain/ 新增汽车座舱/汽车智驾/机器人专项测试横向对比（性能、兼容、稳定、可靠、安全隐私、静态动态、证据链）
+- 2026-12-21：新增 digital-key/ 汽车数字钥匙资料（BLE/UWB/NFC、车控链路、安全攻防、兼容/性能/稳定、自动化台架、测试设计与学习路径）
