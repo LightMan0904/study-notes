@@ -4,6 +4,7 @@
 
 ## 1. 这一篇讲什么
 
+- 先定义：**BLE = Bluetooth Low Energy（低功耗蓝牙）**，Bluetooth SIG 定义的 2.4 GHz 低功耗无线技术；用广播/扫描发现设备，建立连接后用 GATT 读写/通知少量数据。它和车机蓝牙音频的 Classic（BR/EDR）不是一回事，也不是靠信号强度测距的技术。
 - 读者画像：做过车载电子、总线或座舱测试，准备转向数字钥匙测试；会看 CAN、会抓日志，但 BLE 的广播、连接、GATT、配对、回连还容易混在一起。
 - 目标一：只记“测试要用”的 BLE 概念：广播/扫描、GAP/GATT、服务/特征/通知、连接参数、配对/绑定、LE Secure Connections、加密/鉴权；不写代码，不展开协议栈实现。
 - 目标二：按“手机广播/车端扫描 → 连接 → 认证 → 安全通道 → 车控命令 → 响应/状态”走通一遍，并知道每一步失败时该看什么证据。
@@ -20,6 +21,8 @@
 | 质量与工程 | [07 兼容性能与稳定性测试](<07-兼容性能与稳定性测试(compatibility-performance-stability).md>)、[08 自动化测试与台架](<08-自动化测试与台架(automation-and-bench).md>)、[09 测试设计与排障](<09-测试设计与排障(test-design-and-troubleshooting).md>) |
 
 ## 2. 核心内容
+
+**BLE 是什么，先定义再讲测试：** BLE = **Bluetooth Low Energy（低功耗蓝牙）**，是 Bluetooth SIG 制定的 **2.4 GHz 低功耗无线通信技术**。它和车机蓝牙音频用的 **Classic（BR/EDR）** 是两条路线：Classic 面向连续音频/电话，BLE 面向低功耗、短包、间歇的数据交互。BLE 设备先用**广播/扫描**发现彼此，建立**连接**后通过 **GATT** 读写/通知少量数据。数字钥匙用 BLE 完成“发现—连接—认证—下发车控命令”；**RSSI 只是信号强弱，不是距离证据**；需要精确测距时用 UWB（或蓝牙 Channel Sounding，见 [01](<01-数字钥匙全景与演进(digital-key-landscape).md>)/[03](<03-UWB与安全测距(uwb-and-secure-ranging).md>)）。
 
 ### 2.1 BLE 基础：只记测试要用的概念
 
