@@ -61,6 +61,8 @@
 
 更系统的跨域对比（感知-规划-控制、测试方法、安全标准、能力迁移）：[adas-vs-robotics](<../adas-vs-robotics/README.md>)。本目录继续保留 ROS2 入门和测试手册，不重复跨域内容。
 
+机器人的智能语音测试（声学前段、唤醒、ASR、NLU/对话、TTS、语音交互端到端与测试设计）单独放在 [voice-testing](../voice-testing/README.md)；本目录不重复语音算法与声学内容，机器人系统的 ROS2、总线与复现方法仍以本目录为准。
+
 机器人 USB 相机/雷达/IMU/串口/Hub/ROS2 测试：[usb](../usb/README.md)。
 
 ## 5. 机器人常用总线（CANopen / EtherCAT / Modbus）

@@ -11,6 +11,7 @@
 |---|---|---|
 | [bus-protocols](bus-protocols/) | 总线与协议 | 已整理（CAN/CAN FD、LIN、车载以太网、DoIP、SOME/IP） |
 | [bluetooth](bluetooth/) | 蓝牙与车载音频 | 已整理（配对/回连、HFP/PBAP、A2DP/AVRCP、音频焦点、测试排障） |
+| [voice-testing](voice-testing/) | 智能语音测试（机器人/车载） | 已整理（语音链路与声学、前段/唤醒、ASR、NLU/对话、TTS、端到端、测试设计与用例库） |
 | [digital-key](digital-key/) | 汽车数字钥匙（BLE / UWB / NFC） | 已整理（全景、BLE、UWB、NFC、车控、安全、兼容/性能/稳定、自动化、测试设计、学习路径） |
 | [linux](linux/) | Linux 使用与排错 | 已整理（命令与排错） |
 | [adb](adb/) | ADB 调试与自动化 | 已整理（TBOX/车机） |
@@ -60,3 +61,4 @@
 - 2026-12-15：新增 usb/ USB 测试资料（基础/枚举/文件系统、音乐、图片/视频、行车录像、升级、兼容/供电、静态/动态、机器人、工具与排障）
 - 2026-12-15：test-foundations/cross-domain/ 新增汽车座舱/汽车智驾/机器人专项测试横向对比（性能、兼容、稳定、可靠、安全隐私、静态动态、证据链）
 - 2026-12-21：新增 digital-key/ 汽车数字钥匙资料（BLE/UWB/NFC、车控链路、安全攻防、兼容/性能/稳定、自动化台架、测试设计与学习路径）
+- 2026-12-26：新增 voice-testing/ 智能语音测试资料（语音链路/声学、声学前段与唤醒、ASR、NLU/对话、TTS、端到端与机器人场景、经历场景测试设计、质量属性、测试设计与用例库、环境数据工具、缺陷定位）
